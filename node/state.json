@@ -1,0 +1,44 @@
+{
+  "counter": 0,
+  "accepted": 0,
+  "startedAt": "2026-12-22T18:02:55.595Z",
+  "round": "abcdef12",
+  "symbols": {
+    "BTC-USD": {
+      "trades": 0,
+      "shortOnly": false,
+      "stopAvg": 0,
+      "stopQty": 0,
+      "stopSide": null,
+      "openSince": 0,
+      "peak": 0,
+      "trailArmed": false,
+      "cooldownUntil": 0,
+      "fillFloorActive": false
+    },
+    "ETH-USD": {
+      "trades": 0,
+      "shortOnly": false,
+      "stopAvg": 0,
+      "stopQty": 0,
+      "stopSide": null,
+      "openSince": 0,
+      "peak": 0,
+      "trailArmed": false,
+      "cooldownUntil": 0,
+      "fillFloorActive": false
+    },
+    "SOL-USD": {
+      "trades": 0,
+      "shortOnly": false,
+      "stopAvg": 0,
+      "stopQty": 0,
+      "stopSide": null,
+      "openSince": 0,
+      "peak": 0,
+      "trailArmed": false,
+      "cooldownUntil": 0,
+      "fillFloorActive": false
+    }
+  }
+}
